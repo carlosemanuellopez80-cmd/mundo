@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Calculadora de Propinas</title>
+    <link rel="stylesheet" href="color_calculadora.css">
+</head>
+
+<body>
+    <button id="toggle-mode">Modo Oscuro/Claro</button>
+
+    <div class="container">
+        <h1>Calculadora de Propinas</h1>
+        <form id="tip-form">
+            <div class="field">
+                <label>Nombre del cliente:</label>
+                <input type="text" id="nombre">
+                <span class="error" id="err-nombre"></span>
+            </div>
+
+            <div class="field">
+                <label>Total de la cuentas:</label>
+                <input type="number" id="total">
+                <span class="error" id="err-total"></span>
+            </div>
+
+            <div class="field">
+                <label>Porcentaje de propina (%):</label>
+                <input type="number" id="propina">
+                <span class="error" id="err-propina"></span>
+            </div>
+
+            <div class="field">
+                <label>Número de personas:</label>
+                <input type="number" id="personas">
+                <span class="error" id="err-personas"></span>
+            </div>
+
+            <button type="submit">Calcular</button>
+        </form>
+
+        <div id="resultado">
+            <p>Total de propinas: <span id="res-propina">0</span></p>
+            <p>Total por personas: <span id="res-persona">0</span></p>
+        </div>
+    </div>
+
+    <script src="resultados.js"></script>
+</body>
+
+</html>

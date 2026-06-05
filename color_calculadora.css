@@ -1,0 +1,46 @@
+body {
+    font-family: Verdana, sans-serif;
+    font-size: 12px;
+    transition: background 0.3s;
+}
+
+/* Modo Oscuro */
+body.dark-mode {
+    background-color: #333;
+    color: white;
+}
+
+.container {
+    width: 300px;
+    margin: hsl(115, 100%, 50%);
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    border: 1px solid #ccc;
+}
+
+/* Clases de validación */
+.invalid {
+    border: 2px solid red;
+}
+
+.valid {
+    border: 2px solid lab(32.3% 79.2 -107.86 / 0.815);
+}
+
+.error {
+    color: red;
+    font-size: 10px;
+    display: block;
+}
+
+#resultado {
+    margin-top: 20px;
+    font-weight: bold;
+}
